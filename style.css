@@ -1,0 +1,242 @@
+/* ---------- Basics ---------- */
+body {
+  margin: 0;
+  font-family:'popine' Arial, sans-serif;
+  background: #f7f8fa;
+  color: #14213d;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main,
+footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+}
+
+/* ---------- Header and navigation (Flexbox) ---------- */
+header {
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #14213d;
+}
+
+header a {
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a:hover {
+  color: #fcb826;
+}
+
+/* ---------- Book list (Grid) ---------- */
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.book {
+  background: white;
+  border: 1px solid #d9dee7;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.book h3 {
+  margin: 0.5rem 0 0;
+}
+
+.book p {
+  margin: 0.25rem 0;
+}
+
+/* ---------- Form ---------- */
+.field {
+  margin-bottom: 1.25rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+input,
+select {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 2px solid #d9dee7;
+  border-radius: 6px;
+}
+
+button {
+  background: #fcb826;
+  color: #14213d;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+}
+
+.error {
+  color: #b3261e;
+  margin: 0.3rem 0 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  border-top: 1px solid #d9dee7;
+  margin-top: 2rem;
+}
+/* ---------- Filter buttons ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.filter {
+  background: white;
+  color: #14213d;
+  border: 2px solid #14213d;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+}
+
+.filter.active {
+  background: #14213d;
+  color: white;
+}
+/* ---------- Mobile menu button ---------- */
+.nav-toggle {
+  display: none;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 700px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-top: 1rem;
+  }
+}
+/* ---------- Form validation ---------- */
+input.invalid,
+select.invalid {
+  border-color: #b3261e;
+}
+
+#form-success {
+  color: #2f6f4f;
+  font-weight: bold;
+}
+/* ---------- Category colours ---------- */
+.tag {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.book[data-category="educational"] { border-top: 5px solid #2563eb; }
+.book[data-category="fiction"]     { border-top: 5px solid #7c3aed; }
+.book[data-category="dictionary"]  { border-top: 5px solid #0d9488; }
+.book[data-category="romance"]     { border-top: 5px solid #e11d48; }
+.book[data-category="comics"]      { border-top: 5px solid #f59e0b; }
+
+.book[data-category="educational"] .tag { background: #2563eb; }
+.book[data-category="fiction"] .tag     { background: #7c3aed; }
+.book[data-category="dictionary"] .tag  { background: #0d9488; }
+.book[data-category="romance"] .tag     { background: #e11d48; }
+.book[data-category="comics"] .tag      { background: #b45309; }
+/* ---------- Banner ---------- */
+.hero {
+  background: linear-gradient(135deg, #14213d, #2f6f4f);
+  color: white;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin: 0 0 0.5rem;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+}
+
+.hero-button {
+  display: inline-block;
+  background: #fcb826;
+  color: #14213d;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+}
+
+/* ---------- Card hover ---------- */
+.book {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(20, 33, 61, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}

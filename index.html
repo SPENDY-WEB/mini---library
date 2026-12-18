@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pages Corner | Mini Library</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="index.html">Pages Corner</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav">
+    <ul>
+      <li><a href="index.html">Library</a></li>
+      <li><a href="suggest.html">Suggest a book</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+  <h1>Find something to read</h1>
+  <p>Stories, study guides, dictionaries, love stories and comics, all in one small library.</p>
+  <a class="hero-button" href="#books">Browse the books</a>
+</section>
+  <section id="books">
+  <h2>Books</h2>
+  <div class="filters" role="group" aria-label="Filter books by category">
+  <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+  <button class="filter" data-filter="educational" aria-pressed="false">Educational</button>
+  <button class="filter" data-filter="fiction" aria-pressed="false">Fiction</button>
+  <button class="filter" data-filter="dictionary" aria-pressed="false">Dictionary</button>
+  <button class="filter" data-filter="romance" aria-pressed="false">Romance</button>
+  <button class="filter" data-filter="comics" aria-pressed="false">Comics</button>
+</div>
+<ul class="book-list">
+
+  <!-- Educational -->
+  <li class="book" data-category="educational">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Educational</span>
+    <h3>Introduction to Basic Science</h3>
+    <p>By A. Mensah</p>
+    <p>A simple guide to physics, chemistry and biology for beginners.</p>
+  </li>
+  <li class="book" data-category="educational">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Educational</span>
+    <h3>A Brief History of Time</h3>
+    <p>By Stephen Hawking</p>
+    <p>Black holes, the Big Bang and the nature of time, explained for everyone.</p>
+  </li>
+  <li class="book" data-category="educational">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Educational</span>
+    <h3>Learn to Code in Plain English</h3>
+    <p>By Pages Corner Editors</p>
+    <p>HTML, CSS and JavaScript from the very first line.</p>
+  </li>
+
+  <!-- Fiction -->
+  <li class="book" data-category="fiction">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Fiction</span>
+    <h3>Things Fall Apart</h3>
+    <p>By Chinua Achebe</p>
+    <p>A classic novel about life in Igbo society before and during colonial rule.</p>
+  </li>
+  <li class="book" data-category="fiction">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Fiction</span>
+    <h3>Animal Farm</h3>
+    <p>By George Orwell</p>
+    <p>Farm animals take over the farm, and power starts to change them.</p>
+  </li>
+  <li class="book" data-category="fiction">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Fiction</span>
+    <h3>The Alchemist</h3>
+    <p>By Paulo Coelho</p>
+    <p>A shepherd boy travels the desert in search of his dream.</p>
+  </li>
+
+  <!-- Dictionary -->
+  <li class="book" data-category="dictionary">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Dictionary</span>
+    <h3>Pocket English Dictionary</h3>
+    <p>By Pages Corner Editors</p>
+    <p>Quick definitions and spellings for everyday words.</p>
+  </li>
+  <li class="book" data-category="dictionary">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Dictionary</span>
+    <h3>Oxford Advanced Learner's Dictionary</h3>
+    <p>By Oxford University Press</p>
+    <p>Clear meanings and example sentences for students of English.</p>
+  </li>
+  <li class="book" data-category="dictionary">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Dictionary</span>
+    <h3>Dictionary of Science Terms</h3>
+    <p>By Pages Corner Editors</p>
+    <p>Hard science words made simple, from atom to zygote.</p>
+  </li>
+
+  <!-- Romance -->
+  <li class="book" data-category="romance">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Romance</span>
+    <h3>Pride and Prejudice</h3>
+    <p>By Jane Austen</p>
+    <p>A witty love story about manners, family and second chances.</p>
+  </li>
+  <li class="book" data-category="romance">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Romance</span>
+    <h3>Jane Eyre</h3>
+    <p>By Charlotte Brontë</p>
+    <p>An orphan becomes a governess and finds love and a dark secret.</p>
+  </li>
+  <li class="book" data-category="romance">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Romance</span>
+    <h3>Emma</h3>
+    <p>By Jane Austen</p>
+    <p>A confident matchmaker learns that love is harder to arrange than she thinks.</p>
+  </li>
+
+  <!-- Comics -->
+  <li class="book" data-category="comics">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Comics</span>
+    <h3>Anansi Adventures</h3>
+    <p>By K. Boateng</p>
+    <p>A comic about the clever spider and his tricks.</p>
+  </li>
+  <li class="book" data-category="comics">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Comics</span>
+    <h3>Superhero Squad</h3>
+    <p>By Pages Corner Editors</p>
+    <p>Four friends get powers and must protect their city.</p>
+  </li>
+  <li class="book" data-category="comics">
+    <img src="images/cover.svg" alt="Green book cover with a gold border">
+    <span class="tag">Comics</span>
+    <h3>Samurai Tales</h3>
+    <p>By Pages Corner Editors</p>
+    <p>A manga-style adventure about a young swordsman.</p>
+  </li>
+
+</ul>
+</section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Pages Corner</p>
+</footer>
+</body>
+</html>
